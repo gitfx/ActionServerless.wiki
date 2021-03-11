@@ -1,4 +1,6 @@
-Pre-hook script is just normal Bash shell script located in the same folder with the function program file, you can use the pre-hook script to do some preparation or set up environment before running the function program.
+Pre-hook script is just normal Bash shell script located in the same folder with the function program file, you may use the pre-hook script to:
+* do some preparation or set up environment before running the function program
+* Install dependencies for the function program in a language's dependency installation that we haven't support yet at present
 
 The only point you should care is the pre-hook script's name, it starts with the same name with the function program file and ends with a `.sh` suffix. For example, the function program file named `func.py`, its corresponding pre-hook script's name should be `func.py.sh`. 
 
