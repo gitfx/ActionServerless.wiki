@@ -2,4 +2,4 @@ Pre-hook script is just normal Bash shell script located in the same folder with
 
 The only point you should care is the pre-hook script's name, it starts with the same name with the function program file and ends with a `.sh` suffix. For example, the function program file named `func.py`, its corresponding pre-hook script's name should be `func.py.sh`. 
 
-You can find a test case example [here](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/test_pre_hook.py.sh). The script `test_pre_hook.py.sh` is a pre-hook script for the function program [test_pre_hook.py](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/test_pre_hook.py). We use this two programs to test this pre-hook feature.
+You can find a test case example [here](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/test_pre_hook.py.sh). The script `test_pre_hook.py.sh` is a pre-hook script for the function program [test_pre_hook.py](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/test_pre_hook.py). We just use these two programs to test the pre-hook feature.
