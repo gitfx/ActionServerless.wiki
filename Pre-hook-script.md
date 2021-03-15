@@ -6,4 +6,4 @@ The only point you should care is the pre-hook script's name, it is the name of 
 
 You can find a test case example [here](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/test_pre_hook.py.sh). The script `test_pre_hook.py.sh` is a pre-hook script for the function program [test_pre_hook.py](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/test_pre_hook.py). We just use these two programs to test the pre-hook feature.
 
-We also support Bash to create a serverless service, [see here](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/function.sh). But it's unnecessary to write a additional pre-hook script for Bash functions, you can just write all of it in the function code.
+We also support Bash to create a serverless service, [see here](https://github.com/gitx-io/ActionServerless/blob/master/test/func_samples/function.sh). But it's unnecessary to write an additional pre-hook script for Bash functions, you can just write all of it in the function code.
